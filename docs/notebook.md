@@ -54,6 +54,7 @@
     * Web browser access: https://tools.meddra.org/wbb/
     * Downloaded MedDRA version 29.0 from here https://www.meddra.org/software-packages
         * Unzip password stored in .env
+    * See `02_MedDRA_exploration.ipynb` for python code
     
 * **Result:** 
     * There are 5 level in the MedDRA hierarchy: https://www.meddra.org/how-to-use/basics/hierarchy
@@ -67,3 +68,11 @@
         * SMQ is grouped collections. 
         * Both can be useful for my purposes. I will start with SOC for now. 
         * https://www.lexjansen.com/phuse/2014/is/IS03.pdf
+
+## 2026-07-21
+* **Objective:** Explore the biomedical translator KG and understand its underlying structure
+* **Action:**
+    * Downloaded `tmkp.tar.zst` from `https://kgx-storage.ci.transltr.io/releases/tmkp/latest/` to `data\raw\translator`
+        * TMKP stands for text mining knolwedge provider. Looking at the webpage and the direct paths extracted between drugs and genes, most were from the `Text Mining Targeted Association API`
+        * Also downloaded `translator_kg_open.tar.zst` but for some reason there were much fewer hits and no directionality
+    * See `03_NCATS_translator_exploration.ipynb` for python code
